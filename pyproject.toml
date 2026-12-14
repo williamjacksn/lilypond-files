@@ -3,7 +3,7 @@ name = "lilypond-files"
 version = "0.1.0"
 description = "Add your description here"
 readme = "README.md"
-requires-python = ">=3.14"
+requires-python = ">=3.15"
 dependencies = [
     "htpy>=26.5.1",
     "lilypond>=2.24.3,<2.25",
